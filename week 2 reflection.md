@@ -1,0 +1,8 @@
+<span style="font-size:300%;">Week 2 Reflection</span>
+
+"Students need to be educated in a process of ethical questioning concerning their digital outputs and in the resources available to address those questions"
+This interested me. As a student who grew up with technology my whole life the idea of ones 'digital footprint' has been very present. I never considered it as something that might be relevant to anything scholarly. Of course, they cannot be compared in terms of imoact but nonetheless what we put out online impacts someone somehow. I liked this weeks readings. I found the discussion of ethics and practice in archaeology very relevant to the Canadian context. 
+
+This weeks task was rather time consuming but only from my own fault. I ended up going to a couple cemeteries before finding one that was suitable for the project. Once I found one the process of contacting the parish and getting permission was easy and quick. I'm curious about how we view what we have recorded. I'm going to enquire about that in the discord server.
+
+I do not have any particular concerns in terms of the safety of the work i'm doing for this class. Though, in terms of ethics I feel a little strange about interacting with the headstones of people who died untimely deaths. In the graves i recorded this week I came across one larger monument for a girl who died at 18, and another for a baby who passed at eleven months. I don't think there is anything specifically unethical about recording these graves. I think it just made me sad. Maybe it felt invasive to be in the space of a passing that would have come with a different kind of grief than a passing of someone who lived into old age.
